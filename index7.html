@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sifo - JS Challenge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h2 {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>افتح لوحة التحكم (Console) في المتصفح لرؤية نتائج التحدي (اضغط F12)</h2>
+
+    <script>
+        // 1. رسالة ترحيبية ملونة في الـ Console
+        console.log(
+            "%cWelcome %cSifo %cto JS", 
+            "color: green; font-size: 20px;", 
+            "color: white; background-color: red; font-size: 20px;", 
+            "font-size: 20px;"
+        );
+
+        // 2. عرض التقنيات في جدول منظم داخل الـ Console
+        console.table(["HTML", "CSS", "JavaScript"]);
+
+        // 3. مجموعة متداخلة تحتوي على رسالة تحذيرية
+        console.group("Debugging Log");
+          console.warn("Be careful while coding!");
+        console.groupEnd();
+    </script>
+
+</body>
+</html>
